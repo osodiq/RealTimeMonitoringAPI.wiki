@@ -21,6 +21,9 @@ Policies:
 5. Transaction amount exceeds the amount for a given tier.
 Note: Come up with all the endpoints you will need to achieve this
 
+Programming Language:  C#
+Target Framework:  .NET 6.0
+
 **1.1 Create User Registration Endpoint**
 
 Endpoint: POST /api/user/registration.
