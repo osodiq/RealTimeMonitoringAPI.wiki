@@ -23,7 +23,7 @@ Note: Come up with all the endpoints you will need to achieve this
 
 **1.1 Create User Registration Endpoint**
 
-Endpoint: POST /api/user/registration
+Endpoint: POST /api/user/registration.
 Description: User is the first activity. It is only a registered user that can create transaction. Upon successful creation, an email notification containing UserID and secret will be sent to the user registered userName (email address).
 Request Body:
 {
